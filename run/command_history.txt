@@ -1,5 +1,0 @@
-/enchant @s minecraft:projectile_protection 2
-/give Player309 minecraft:ender_chest
-/give Player309 minecraft:anvil
-/summon minecraft:mule
-/summon horse
