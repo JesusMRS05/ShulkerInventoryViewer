@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 6005,
+      "minecraft:walk_one_cm": 4710,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 6005,
+      "minecraft:open_shulker_box": 3,
+      "minecraft:jump": 37,
+      "minecraft:time_since_death": 6005,
+      "minecraft:open_enderchest": 2,
+      "minecraft:interact_with_furnace": 2,
+      "minecraft:sprint_one_cm": 1686,
+      "minecraft:open_chest": 1,
+      "minecraft:total_world_time": 6014,
+      "minecraft:fly_one_cm": 6068,
+      "minecraft:interact_with_anvil": 1
+    },
+    "minecraft:used": {
+      "minecraft:ender_chest": 1,
+      "minecraft:chest": 1,
+      "minecraft:anvil": 1,
+      "minecraft:furnace": 1
+    }
+  },
+  "DataVersion": 4903
+}

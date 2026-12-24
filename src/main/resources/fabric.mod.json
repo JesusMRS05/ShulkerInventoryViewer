@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "shulker_inventory_viewer",
+  "version": "${version}",
+  "name": "Shulker Inventory Viewer",
+  "description": "Shows all 27 slots of a shulker box as a chest-like inventory preview.",
+  "authors": ["OpenAI"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.shulkerinventoryviewer.ShulkerInventoryViewer"]
+  },
+  "mixins": ["shulker_inventory_viewer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
