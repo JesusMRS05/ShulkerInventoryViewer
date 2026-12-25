@@ -1,24 +1,23 @@
-# ShulkerInventoryViewer
+# ShulkerInventoryViewer — ViaFabricPlus legacy-data fix (source)
 
-A Minecraft 26.2 mod that displays a full 27-slot preview of shulker box contents when hovering over them in container interfaces.
+Minecraft 26.2 / Fabric. This build attempts to reconstruct shulker previews from the original
+legacy NBT retained by ViaFabricPlus/ViaVersion.
 
-## Features
+## Why this build exists
+The supplied `latest.log` shows that `minecraft:custom_data` contains
+`BlockEntityTag.Items` with the original 1.12-style `id`, `Count`, `Damage`, and `Slot` fields.
+For example, `minecraft:stone` with `Damage:5` means andesite, while the modern
+`minecraft:container` component may already have the translated/wrong stack list.
 
-- Displays all 27 shulker inventory slots.
-- Works across tested container interfaces, including chests, furnaces, hoppers, crafting tables, and more.
-- Removes the standard shulker tooltip while showing the custom preview.
-- Read-only preview; does not modify the shulker contents.
+The reader now detects legacy `Count`/`Damage` item tags, maps common 1.12 ids and metadata
+variants to modern item ids (stone variants, logs, planks, wool/colors, dirt, sandstone, etc.),
+and selects the most populated candidate inventory. This is a targeted workaround, not a complete
+mapping of every item in Minecraft 1.12.2. Unknown ids fall back to the modern codec or same-name item.
 
-## Development and Credit
-
-This project was completely vibe-coded with AI assistance.
-
-I do not claim credit for the code or its implementation. The mod was created through AI-assisted prompting and iteration, with testing and feedback in Minecraft 26.2.
+## Build
+Requires Java 25 and Gradle. Run `gradle build`; the mod JAR is written to `build/libs/`.
+This ZIP contains source, not a precompiled JAR. Test in a copy of the instance first.
 
 ## Compatibility
 
-- Minecraft 26.2
-
-## Disclaimer
-
-This project is provided as-is, without any guarantee of compatibility or support.
+- Compatible with Minecraft 1.12.2 servers via ViaFabricPlus on a Minecraft 26.2 client.
